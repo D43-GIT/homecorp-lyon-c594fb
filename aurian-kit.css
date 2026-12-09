@@ -135,8 +135,8 @@ html{color-scheme:only light}
 .k-hero .eyebrow{text-align:center;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
 .k-hero .k-lead{margin:0 auto;max-width:38ch}
 .k-hero .k-phones{margin-top:34px;height:clamp(360px,86vw,560px)}
-.k-hero .k-phone{--pw:clamp(112px,25vw,214px)}
-.k-hero .k-phone:nth-child(2){--pw:clamp(138px,31vw,248px)}
+.k-hero .k-phone{--pw:clamp(84px,25vw,214px)}
+.k-hero .k-phone:nth-child(2){--pw:clamp(104px,31vw,248px)}
 .k-hero .k-phone:nth-child(1),.k-hero .k-phone:nth-child(3){filter:none}
 .k-hero .k-row{justify-content:center;margin-top:30px;flex-wrap:wrap}
 @media(max-width:560px){.k-hero .k-row .k-btn{width:100%;justify-content:center}}
@@ -211,3 +211,5 @@ html{color-scheme:only light}
 .k-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);opacity:0;background:#1A1A1A;color:#F1E9DA;padding:12px 18px;border-radius:14px;font-size:16px;transition:opacity .3s,transform .3s;z-index:90;pointer-events:none;max-width:90vw}
 .k-toast.on{opacity:1;transform:translateX(-50%)}
 .k-hero .k-phones .k-phone:not(:nth-child(2)) .k-tag{display:none}
+.k-pack{height:100%}.k-pack ul{flex:1 1 auto}
+.k-pack .pickb{position:static;top:auto;left:auto;right:auto;bottom:auto;z-index:auto;transform:none}
